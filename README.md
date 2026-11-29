@@ -1,7 +1,6 @@
 # Local-AI-model-
 Qwen2.5-0.5B AI chatbot
 
-
 # Qwen AI Chatbot 🤖
 
 A lightweight AI chatbot powered by **Qwen2.5-0.5B-Instruct** using Python and Hugging Face Transformers. Run the model locally on your computer, interact through CMD, or launch a Flask-based web interface.
