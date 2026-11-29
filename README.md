@@ -87,7 +87,7 @@ Check that the main libraries are installed:
 python -c "import torch, transformers, flask; print('PyTorch:', torch.__version__); print('Transformers:', transformers.__version__); print('Flask:', flask.__version__)"
 ```
 
-**Note:** PyTorch and Transformers may take time to install. The first model run also requires an internet connection to download the model files.
+**Note:** PyTorch and Transformers may take time to install. The first model run also requires an internet connection to download the model files.After that follow these steps
 
 ## 🧠 Step 4: Download and test the Qwen model
 
