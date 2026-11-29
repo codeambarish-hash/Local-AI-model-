@@ -336,7 +336,7 @@ Confirm the repository URL, authentication, and whether the remote repository al
 
 This project is intended for local development unless you have separately secured and deployed the web application.
 
-- Do not expose Flask's debug server to the public internet.
+- Do not expose Flask's debug server to the public or local internet.
 - Validate uploaded file types and file sizes.
 - Use unique, safely generated filenames for uploads.
 - Keep uploaded documents private and delete temporary files when appropriate.
